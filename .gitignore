@@ -16,9 +16,10 @@ env/
 # Logs and databases
 *.log
 *.db
-horizon_memory.db
-horizon.log
-log_tail.txt
+# keep local DB and logs in repo? removed specific ignores to upload them
+## horizon_memory.db
+## horizon.log
+#log_tail.txt
 
 # Audio / test artifacts
 *.wav
@@ -28,8 +29,8 @@ Thumbs.db
 .DS_Store
 
 # Large binaries and model artifacts (keep out of VCS)
-Project/horizon/bin/
-Project/horizon/bin/piper/
+#Project/horizon/bin/
+#Project/horizon/bin/piper/
 
 # Python package build
 build/
