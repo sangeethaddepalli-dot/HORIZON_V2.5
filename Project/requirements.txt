@@ -1,0 +1,64 @@
+# Core Machine Learning & Vision
+numpy==2.4.4
+opencv-python==4.13.0.92
+scipy==1.17.1
+pillow==12.1.1
+pytesseract==0.3.13
+
+# Desktop Automation & Control
+pywinauto==0.6.9
+PyAutoGUI==0.9.54
+pyperclip==1.11.0
+PyGetWindow==0.0.9
+pywin32==311
+
+# Speech & Audio Pipeline
+edge-tts==7.2.8
+pygame-ce==2.5.7
+sounddevice==0.5.5
+audioread==3.1.0
+SpeechRecognition==3.15.2
+pydub==0.25.1
+
+# AI & LLM Connectivity
+ollama==0.6.1
+requests==2.33.1
+beautifulsoup4==4.14.3
+duckduckgo_search==8.1.1
+thefuzz==0.22.1
+
+# ────────────────────────────────────────────────────────────────────────────
+# SYSTEM DEPENDENCIES (External to Python)
+# ────────────────────────────────────────────────────────────────────────────
+#
+# 1. Tesseract OCR Engine:
+#    - Required by pytesseract.
+#    - Windows: Install from https://github.com/UB-Mannheim/tesseract/wiki
+#    - Ensure 'tesseract' is in your System PATH.
+#
+# 2. FFmpeg:
+#    - Required by audioread/pydub for audio processing.
+#    - Windows: Install via 'setup_ffmpeg.ps1' or from https://ffmpeg.org/download.html
+#    - Ensure 'ffmpeg' and 'ffprobe' are in your System PATH.
+#
+# 3. Piper (Local Offline AI Voice):
+#    - Required for offline speech fallback.
+#    - Setup: Run 'setup_piper.ps1' to automatically install binaries and models.
+#    - Downloads to 'horizon/bin/piper/'.
+#
+# 4. Ollama (Local LLM):
+#    - Required for offline inference.
+#    - Install from https://ollama.com/.
+#    - Model Required: 'llama3' (8B Version).
+#    - Setup: Run 'ollama pull llama3' before launching HORIZON.
+#
+# 5. Internet Connection:
+#    - Required for edge-tts (neural synthesis) and web searches.
+#
+# 5. Audio Hardware:
+#    - Working speakers/headphones for output.
+#    - Working microphone for voice commands.
+#
+# 6. Windows OS:
+#    - Primarily designed for Windows 10/11 due to pywinauto/ctypes usage.
+# ────────────────────────────────────────────────────────────────────────────

@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# Logs and databases
+*.log
+*.db
+horizon_memory.db
+horizon.log
+log_tail.txt
+
+# Audio / test artifacts
+*.wav
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Large binaries and model artifacts (keep out of VCS)
+Project/horizon/bin/
+Project/horizon/bin/piper/
+
+# Python package build
+build/
+dist/
+*.egg-info/
+
+# Environment files
+.env
